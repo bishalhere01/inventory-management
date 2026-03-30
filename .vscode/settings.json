@@ -1,0 +1,13 @@
+{
+  "css.lint.enabled": false,
+  "css.validate": false,
+  "css.suggest.enabled": false,
+  "scss.suggest.enabled": false,
+  "less.suggest.enabled": false,
+  "tailwindCSS.suggestions": false,
+  "tailwindCSS.classAttributes": [],
+  "tailwindCSS.validate": false,
+  "[css]": {
+    "editor.suggest.enabled": false
+  }
+}
