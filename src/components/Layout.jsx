@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 import { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import Logo from '../assets/logo.png';
+const Logo = '/swift.png';
 import Footer from './Footer';
 import WorkspaceModal from './WorkspaceModal';
 
@@ -116,7 +116,7 @@ export default function Layout() {
 
       {/* High-End Sidebar - Gradient Red */}
       <aside 
-        className={`fixed lg:relative inset-y-0 left-0 bg-gradient-to-b from-brand-red to-red-800 shrink-0 flex flex-col transition-all duration-300 ease-in-out z-50 shadow-2xl ${
+        className={`fixed lg:relative inset-y-0 left-0 bg-gradient-to-b from-brand-red to-[#E15312] shrink-0 flex flex-col transition-all duration-300 ease-in-out z-50 shadow-2xl ${
           isSidebarOpen ? 'w-52 translate-x-0' : 'w-20 -translate-x-full lg:translate-x-0'
         }`}
       >
@@ -126,7 +126,7 @@ export default function Layout() {
            {isSidebarOpen ? (
                <div className="flex items-center w-full h-full gap-2">
                    <div className="flex-1 h-full flex items-center">
-                         <img src={Logo} alt="J & J Baker's Cakes" className="w-full h-full object-contain" />
+                         <img src={Logo} alt="Brand Logo" className="w-full h-full object-contain" />
                    </div>
                    <button 
                        onClick={() => setIsSidebarOpen(!isSidebarOpen)} 
@@ -242,7 +242,7 @@ export default function Layout() {
         <div className="p-3 border-t border-white/10 bg-black/15 z-10 backdrop-blur-sm">
              <button 
                 onClick={logout} 
-                className={`flex items-center gap-3 w-full p-2.5 text-white/90 bg-white/5 hover:bg-white hover:text-red-600 rounded-xl transition-all duration-300 group ${!isSidebarOpen && 'justify-center'}`}
+                className={`flex items-center gap-3 w-full p-2.5 text-white/90 bg-white/5 hover:bg-white hover:text-brand-red rounded-xl transition-all duration-300 group ${!isSidebarOpen && 'justify-center'}`}
                 title={!isSidebarOpen ? "Sign Out" : ""}
             >
                  <LogOut size={18} className="transition-colors" />
@@ -294,7 +294,7 @@ export default function Layout() {
                          <div className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">Active User</div>
                          <div className="text-sm font-bold text-gray-800 leading-none mt-0.5">{currentUser.username || 'Admin'}</div>
                      </div>
-                     <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-brand-red to-red-600 flex items-center justify-center text-white font-bold text-lg shadow-md border border-red-700/50">
+                     <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-brand-red to-[#c9450c] flex items-center justify-center text-white font-bold text-lg shadow-md border border-[#c9450c]/50">
                          {currentUser.username ? currentUser.username[0].toUpperCase() : 'A'}
                      </div>
                  </div>

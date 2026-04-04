@@ -93,11 +93,11 @@ function buildPdfDocDefinition(supplierOrSnapshot, poNumber, poDateStr, expected
                 logoBase64 ? { image: logoBase64, width: 190, height: 80, margin: [0, 0, 10, 0] } : {},
                 {
                   stack: [
-                    { text: "J & J Baker's Cakes", style: "companyName" },
+                    { text: "SwiftShell1960", style: "companyName" },
                     { text: "(Manufacturers of Food Products)", style: "subHeader" },
                     { text: "Hubli", style: "companyAddress" },
                     { columns: [{ text: "GST: 29AACCP6968P1ZD", style: "companyMeta" }, { text: "CIN: U01541KA2000PTC026931", style: "companyMeta" }], alignment: "center", columnGap: 6 },
-                    { text: "Email: mails@popular1960.com | Web: www.popular1960.com", style: "companyMeta" },
+                    { text: "Email: mails@SwiftShell1960.com | Web: www.SwiftShell1960.com", style: "companyMeta" },
                     { text: "Ph: 9901107771", style: "companyMeta" },
                   ],
                   alignment: "",
@@ -138,11 +138,11 @@ function buildPdfDocDefinition(supplierOrSnapshot, poNumber, poDateStr, expected
     ],
     footer: (currentPage, pageCount) => ({ columns: [{ text: `Page ${currentPage} of ${pageCount}`, alignment: "right", fontSize: 8, margin: [0, 0, 40, 0], color: "#9CA3AF" }] }),
     styles: {
-      companyName: { fontSize: 18, bold: true, alignment: "center", color: "#B91C1C", fontFeatures: ["smcp"] },
+      companyName: { fontSize: 18, bold: true, alignment: "center", color: "#ce5a1cff", fontFeatures: ["smcp"] },
       subHeader: { fontSize: 9, alignment: "center", italics: true, color: "#4B5563", margin: [0, 2, 0, 2] },
       companyAddress: { fontSize: 9, alignment: "center", color: "#374151" },
       companyMeta: { fontSize: 8, alignment: "center", color: "#4B5563" },
-      poTitle: { fontSize: 14, bold: true, alignment: "center", color: "#B91C1C", margin: [5, 5, 5, 5], characterSpacing: 2 },
+      poTitle: { fontSize: 14, bold: true, alignment: "center", color: "#ce5a1cff", margin: [5, 5, 5, 5], characterSpacing: 2 },
       sectionHeader: { fontSize: 10, bold: true, color: "#6B7280", margin: [0, 0, 0, 5], decoration: "underline", decorationColor: "#E5E7EB" },
       infoText: { fontSize: 10, color: "#374151", lineHeight: 1.3 },
       tableRow: { fontSize: 10, color: "#1F2937", margin: [0, 5, 0, 5] },

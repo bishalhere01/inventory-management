@@ -130,8 +130,8 @@ export default function Login() {
           </div>
           
           <div className="mt-8 text-left">
-            <p className="text-[15px] text-white/90 font-medium leading-relaxed max-w-sm">
-              With the love of crores of people Popular won<br/>
+            <p className="text-[14px] text-white/90 font-medium leading-relaxed max-w-sm">
+              With the love of crores of people SwiftShell won<br/>
               Most Emerging Brand of India 2023
             </p>
           </div>
