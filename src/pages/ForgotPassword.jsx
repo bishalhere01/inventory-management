@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Loader2, Mail, ArrowLeft, CheckCircle } from "lucide-react";
-import Logo from "../assets/logo.png";
+import Logo from "../assets/swiftpdf.png";
 
 export default function ForgotPassword() {
   const [email, setEmail] = useState("");
@@ -56,7 +56,7 @@ export default function ForgotPassword() {
             <div className="bg-white p-6 rounded-3xl shadow-2xl shadow-black/20">
               <img
                 src={Logo}
-                alt="J & J Baker's Cakes"
+                alt="swiftshell"
                 className="h-32 object-contain"
               />
             </div>
@@ -80,7 +80,7 @@ export default function ForgotPassword() {
             <div className="inline-block bg-white p-4 rounded-2xl shadow-lg mb-4 border border-slate-100">
               <img
                 src={Logo}
-                alt="J & J Baker's Cakes"
+                alt="swiftshell"
                 className="h-16 object-contain"
               />
             </div>

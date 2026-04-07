@@ -9,7 +9,7 @@ import {
   XCircle,
   Lock,
 } from "lucide-react";
-import Logo from "../assets/logo.png";
+import Logo from "../assets/swiftpdf.png";
 
 export default function ResetPassword() {
   const { token } = useParams();

@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useStore } from "../store";
 import { useNavigate, Link, useLocation } from "react-router-dom";
 import { Loader2, Eye, EyeOff } from "lucide-react";
-const Logo = "/swift.png";
+const Logo = "../public/swiftshell.png";
 import Footer from "../components/Footer";
 
 export default function Login() {
@@ -206,7 +206,8 @@ export default function Login() {
                 </div>
               </div>
 
-              <div className="flex items-center pt-2">
+              <div className="flex items-center justify-between pt-2">
+                <div className="flex items-center">
                   <input 
                     type="checkbox" 
                     id="remember" 
@@ -217,6 +218,10 @@ export default function Login() {
                   <label htmlFor="remember" className="ml-2.5 block text-[15px] text-[#E15312] font-semibold cursor-pointer">
                     Remember Me
                   </label>
+                </div>
+                <Link to="/forgot-password" className="text-[14px] text-[#E15312] font-semibold hover:underline">
+                  Forgot Password?
+                </Link>
               </div>
 
               {error && (

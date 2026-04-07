@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 import { useState, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-const Logo = '/swift.png';
+const Logo = '/swiftshell.png';
 import Footer from './Footer';
 import WorkspaceModal from './WorkspaceModal';
 

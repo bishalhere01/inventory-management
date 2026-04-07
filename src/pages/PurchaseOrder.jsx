@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { Fragment } from "react";
 import AlertModal from "../components/AlertModal";
-import Logo from "../assets/logo.png";
+import Logo from "../assets/swiftpdf.png";
 
 import pdfMake from "pdfmake/build/pdfmake";
 import pdfFonts from "pdfmake/build/vfs_fonts";
